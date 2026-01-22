@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>io.gateway</groupId>
+    <artifactId>Surge</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+    <modules>
+        <module>surge-core</module>
+        <module>surge-context</module>
+        <module>surge-common</module>
+        <module>surge-spi</module>
+        <module>surge-plugins</module>
+        <module>surge-concurrent</module>
+        <module>surge-processor</module>
+        <module>surge-protocol</module>
+        <module>surge-loadbalance</module>
+        <module>surge-ratelimit</module>
+        <module>surge-breaker</module>
+        <module>surge-client</module>
+        <module>surge-console</module>
+        <module>surge-register</module>
+        <module>surge-config</module>
+    </modules>
+
+    <properties>
+        <maven.compiler.source>17</maven.compiler.source>
+        <maven.compiler.target>17</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+</project>
