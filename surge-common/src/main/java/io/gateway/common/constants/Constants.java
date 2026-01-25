@@ -88,11 +88,11 @@ public interface Constants {
 
     String UNIQUE_ID = "uniqueId";
 
-    String APPLICATION_CONFIG_NAME = "polaris-consumer";
+    String APPLICATION_CONFIG_NAME = "surge-consumer";
 
-    String APPLICATION_OWNER = "polaris";
+    String APPLICATION_OWNER = "surge";
 
-    String APPLICATION_ORGANIZATION = "polaris";
+    String APPLICATION_ORGANIZATION = "surge";
 
     int DEFAULT_TIMEOUT = 5000;
 
@@ -114,7 +114,7 @@ public interface Constants {
 
     String RLB_NAME = "rlb";
 
-    String POLARIS_GATEWAY = "polaris-gateway";
+    String SURGE_GATEWAY = "surge-gateway";
 
     String RESPONSE_MOCK = "mock success";
 
@@ -146,7 +146,7 @@ public interface Constants {
 
     long SCHEDULE_TIME_MS = 5000;
 
-    String POLARIS = "polaris";
+    String SURGE = "surge";
 
     String RPC_LOAD_BALANCE = "rpc_load_balance";
 
